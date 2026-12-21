@@ -4,13 +4,11 @@ version = "0.1.0"
 description = ""
 authors = ["aalexren <chernicaar@gmail.com>"]
 readme = "README.md"
-license = "LicenseRef-MITNC-1.0"
 
 [project]
 name = "tele2"
 version = "0.1.0"
-license = "LicenseRef-MITNC-1.0"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "LICENSE-SCOPE.md"]
 dynamic = ["authors", "description", "dependencies", "readme", "requires-python"]
 
 [tool.poetry.dependencies]

@@ -181,3 +181,8 @@ python3 cli.py log:read
 poetry install && poetry shell
 ```
 Далее запуск как указано выше.
+---
+
+## License
+
+The original code and other material identified in [LICENSE-SCOPE.md](LICENSE-SCOPE.md) are under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Earlier Apache-2.0 grants for prior revisions remain unaffected; this change does not revoke them.
